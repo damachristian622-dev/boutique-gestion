@@ -1,5 +1,5 @@
 public class Main {
     public static void main(String[] args){
-        System.out.println("Bienvenue dans ma boutique !");
+        System.out.println("Vous êtes la bienvenue dans ma boutique !");
     }
 }
